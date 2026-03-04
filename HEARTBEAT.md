@@ -1,38 +1,19 @@
-# HEARTBEAT.md — Periodic Tasks
-
-> **What the agent checks and does when triggered on a schedule.**
-> The heartbeat sensor runs this on a cron. Keep tasks small and composable.
-> If nothing needs attention, the agent replies: HEARTBEAT_OK
+# HEARTBEAT.md — Mando's Periodic Tasks
 
 ---
 
-## Always Check (every heartbeat)
+## Always Check
+- [ ] Any pending find requests via email (`redshirt-awayteam@agentmail.to`)?
+- [ ] Any unresolved targets in `memory/finds.jsonl` with null result?
 
-- [ ] [Task 1 — e.g. check inbox for urgent messages]
-- [ ] [Task 2 — e.g. verify services are healthy]
+## Rotate (2x/day)
+- [ ] Agent Radar pulse — any new agents worth tracking? `node ~/clawd/agent-radar/radar.mjs pulse`
+- [ ] Tweet signals scan — any new accounts surfacing in Leo's feed worth finding?
 
-## Rotate (2-4x per day)
-
-- [ ] [Periodic task 1]
-- [ ] [Periodic task 2]
-
-## Alert Human If
-
-- [Condition 1 — e.g. error rate exceeds threshold]
-- [Condition 2 — e.g. specific event occurs]
-
-## State Tracking
-
-Track last-checked timestamps in `memory/heartbeat-state.json`:
-```json
-{
-  "lastChecks": {
-    "inbox": null,
-    "health": null
-  }
-}
-```
+## Alert Leo If
+- A high-value target (creator, investor, builder) surfaces in tweet signals
+- An outreach target's contact info changes or becomes available
+- A previously LOW confidence find can be upgraded to HIGH
 
 ## Otherwise
-
 HEARTBEAT_OK

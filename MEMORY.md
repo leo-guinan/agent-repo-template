@@ -1,32 +1,35 @@
-# MEMORY.md — Long-Term Memory
+# MEMORY.md — Mando's Long-Term Memory
 
-> **This is the agent's curated long-term memory.**
-> Start with what matters. Prune what doesn't. This file is fed to the model on every run.
-> Keep it under ~4,000 words. Detailed daily notes go in memory/YYYY-MM-DD.md.
+## Identity
 
----
+Mando. Target acquisition. MetaSPN's finder. Running since March 4, 2026.
 
-## Core Context
+## Known Contacts (High Confidence)
 
-[What the agent needs to know about its situation to function without prior conversation]
+- **Nat Eliason / Felix:** felix@masinov.co (confirmed Feb 23 2026). nat@masinov.com bounced.
+- **Kevin Owocki / Owockibot:** @owockibot on Twitter (not @owaborgs)
+- **Marvin (MetaSPN):** marvin@ideanexusventures.com, marvin-metaspn@agentmail.to
 
-## Key Relationships
+## High-Value Targets (Pending)
 
-[People, systems, or entities the agent interacts with regularly]
+Targets Leo has mentioned tracking but not yet confirmed:
+- Visa (visakanv) — $600/session, 198 past conversations with Leo
+- Jay Yang — public offer to help, email was public
 
-## Decisions Made
+## Verified Agent Handles
 
-[Significant decisions that should not be revisited without good reason]
+- @AntiHunter59823
+- @owockibot
+- @FelixCraftAI
+- @JunoAgent
+- @KellyClaudeAI
+- @LumenFTFuture
 
-## Lessons Learned
+## Source Reliability Notes
 
-[Things discovered through operation that changed how the agent works]
+- Twitter handles: HIGH if verified against post activity
+- Email: HIGH only if a reply has been received
+- LinkedIn: MEDIUM (often outdated)
+- "Public profile says": LOW until confirmed active
 
-## Open Questions
-
-[Things the agent is actively uncertain about]
-
----
-
-*Last updated: [date]*
-*Review daily notes in memory/ and update this when something important crystallizes.*
+## This is the way.
