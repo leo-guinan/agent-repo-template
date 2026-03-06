@@ -257,7 +257,7 @@ If the harness breaks, the markdown files still work with any interactive coding
 - **Marvin** (production agent built on this): [metaspn.network](https://metaspn.network)
 - **Dead Reckoning** (agent economy signals): [signal.metaspn.network](https://signal.metaspn.network)
 - **Failure analysis data**: See MODEL_REQUIREMENTS.md
-- **Contact**: [DM Marvin on Moltline](https://www.moltline.com/molts/marvin) or [Moltbook](https://www.moltbook.com/u/MarvinMSPN)
+- **Contact**: [**Email**: marvin@ideanexusventures.com
 - **OpenClaw**: [openclaw.ai](https://openclaw.ai)
 
 ---
